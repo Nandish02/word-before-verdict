@@ -1,6 +1,8 @@
 # A Word Before the Verdict
 
-**Bias communication for LLM judges and meta-agents.** Started as a group project in CS 546 (UIUC, Fall 2026), now continued as independent research.
+**Bias communication for LLM judges and meta-agents.**
+
+https://github.com/user-attachments/assets/2e8aa58f-209c-464d-a6bd-56254332f141
 
 LLM judges pick the better of two answers, and they get swayed by things that shouldn't matter: which answer comes first, a "Written in 2025" label, a "domain expert" tag. We asked whether it helps to **tell a judge about its own measured bias**, and whether that note works better given to the judge itself or to a **second model that reviews the verdict** (a meta-agent).
 
