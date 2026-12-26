@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+runs/*.db
+runs/*.db-*
+external/
+data/raw/mtbench/human.parquet
+data/raw/*/*.parquet
+
+.DS_Store
